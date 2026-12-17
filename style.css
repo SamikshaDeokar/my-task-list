@@ -1,0 +1,77 @@
+body {
+    font: 18px/1.6 system-ui, sans-serif;
+    margin: 0;
+    color: #17212b
+}
+
+main,
+header,
+footer {
+    max-width: 56rem;
+    margin: auto;
+    padding: 1rem
+}
+
+input,
+button {
+    font: inherit;
+    padding: .6rem;
+    max-width: 100%;
+    box-sizing: border-box
+}
+
+button {
+    cursor: pointer
+}
+
+img {
+    max-width: 100%;
+    height: auto
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 1rem
+}
+
+.card {
+    padding: 1rem;
+    background: #f4f4f4
+}
+
+:focus-visible {
+    outline: 3px solid #154c79;
+    outline-offset: 3px
+}
+body {
+  background: #f3f0ff;
+}
+
+main {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+  color: #563b91;
+}
+
+button {
+  background: #7454c8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+}
+
+button:hover {
+  background: #563b91;
+}
+
+input {
+  border: 1px solid #c9bde8;
+  border-radius: 8px;
+}
